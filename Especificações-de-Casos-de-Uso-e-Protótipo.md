@@ -19,6 +19,7 @@
 
 ## Antônio Biasotti Amorim - Devolver produto
 
-- Especificações de Casos de uso: https://github.com/bk5559/DS-
+- Especificações de Casos de uso: [Especificacao_Caso_de_Uso_devolver_pedido.pdf](https://github.com/bk5559/DS-2/files/9592443/Especificacao_Caso_de_Uso_devolver_pedido.pdf)
+
 
 ![Protótipo de Devolução do Produto](https://user-images.githubusercontent.com/102745879/190872735-647caec5-e3e6-42fc-afc0-114eac000873.png)
