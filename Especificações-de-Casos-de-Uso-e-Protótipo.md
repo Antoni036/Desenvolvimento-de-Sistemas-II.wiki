@@ -1,5 +1,3 @@
-# Especificações de Casos de uso e Protótipo
-
 ## Gabriel Moreira Cabral - Fazer pedido
 
 
