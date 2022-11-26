@@ -10,7 +10,7 @@ Sistema de entregas em geral
 Sistema de entregas em geral: Comida, roupas, farmácia, etc.
 
 ## Integrantes
-### Antônio Amorim Biasotti
+### Antônio Biasotti Amorim
 Olá, muito prazer me chamo Antônio, tenho 20 anos e atualmente estou no 4º semestre de Sistemas De Informação na Universidade Presbiteriana Mackenzie. Passei a me interessar por programação quando ingressei no Ensino Médio e busquei cursos gratuitos no Youtube sobre Python, HTML5 e CSS3. Com essa primeira introdução nesse mundo, já vi que sonhava em me tornar um profissional nessa área e desde então estou buscando esse sonho.
 ### Benjamim Kim
 Meu nome é Benjamim Kim, sou estudante de Sistemas de informação pelo Mackenzie. Tenho interesse em trabalhar na área de segurança.
